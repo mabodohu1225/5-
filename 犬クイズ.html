@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<!-- saved from url=(0037)https://www.japanitguide.com/compiler -->
+<html lang="ja"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--[if IE]>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge,chrome=1'/>
+    <![endif]-->
+    <meta name="keywords" content="online compiler">
+    <meta name="description" content="online compiler - ITチュートリアル">
+
+
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="online compiler - ITチュートリアル">
+    <meta property="og:description" content="online compiler - ITチュートリアル">
+    <meta property="og:image" content="https://www.japanitguide.com/dist/images/logo/logo-ly.webp" )="">
+    <meta property="og:url" content="https://www.japanitguide.com">
+    <link rel="canonical" href="https://www.japanitguide.com/">
+
+    <title>online compiler - ITチュートリアル</title>
+
+    <link href="./犬クイズ_files/pace-theme-minimal.css" rel="stylesheet">
+    <link href="./犬クイズ_files/bootstrap.min.css" rel="stylesheet">
+
+    <link href="./犬クイズ_files/style.css" rel="stylesheet">
+    <link href="./犬クイズ_files/editor.css" rel="stylesheet">
+    <link href="./犬クイズ_files/plugins.css" rel="stylesheet">
+
+    <link href="./犬クイズ_files/simple-line-icons.css" rel="stylesheet">
+    <link href="./犬クイズ_files/font-awesome.min.css" rel="stylesheet">
+
+
+    <script src="./犬クイズ_files/reactive_library_fy2021.js.ダウンロード"></script><script src="./犬クイズ_files/show_ads_impl_fy2021.js.ダウンロード"></script><script src="./犬クイズ_files/pace.min.js.ダウンロード"></script>
+
+
+    <script src="./犬クイズ_files/jquery.min.js.ダウンロード"></script>
+    <script src="./犬クイズ_files/layer.js.ダウンロード"></script><link rel="stylesheet" href="./犬クイズ_files/layer.css" id="layui_layer_skinlayercss" style="">
+    <script src="./犬クイズ_files/bootstrap.min.js.ダウンロード"></script>
+
+    <script type="text/javascript">
+        var _MTONS = _MTONS || {};
+        _MTONS.BASE_PATH = '';
+        _MTONS.LOGIN_TOKEN = '';
+    </script>
+
+    <script src="./犬クイズ_files/sea.js.ダウンロード"></script>
+    <script src="./犬クイズ_files/sea.config.js.ダウンロード"></script>
+    <!-- jQuery -->
+    <script src="./犬クイズ_files/plugins.js.ダウンロード"></script>
+
+    <!-- plugins.js -->
+    <script src="https://your-cdn-provider.com/path/to/plugins.js"></script>
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon-precomposed" href="https://www.japanitguide.com/dist/images/logo/m-ly.webp">
+    <link rel="shortcut icon" href="https://www.japanitguide.com/dist/images/logo/m-ly.webp">
+    <link href="./犬クイズ_files/prism.min.css" rel="stylesheet">
+
+    <script src="./犬クイズ_files/prism.min.js.ダウンロード"></script>
+    <!--google serch-->
+    <script src="./犬クイズ_files/adsbygoogle.js.ダウンロード" crossorigin="anonymous" data-checked-head="true"></script><meta http-equiv="origin-trial" content="AlK2UR5SkAlj8jjdEc9p3F3xuFYlF6LYjAML3EOqw1g26eCwWPjdmecULvBH5MVPoqKYrOfPhYVL71xAXI1IBQoAAAB8eyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><meta http-equiv="origin-trial" content="Amm8/NmvvQfhwCib6I7ZsmUxiSCfOxWxHayJwyU1r3gRIItzr7bNQid6O8ZYaE1GSQTa69WwhPC9flq/oYkRBwsAAACCeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><meta http-equiv="origin-trial" content="A9nrunKdU5m96PSN1XsSGr3qOP0lvPFUB2AiAylCDlN5DTl17uDFkpQuHj1AFtgWLxpLaiBZuhrtb2WOu7ofHwEAAACKeyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="A93bovR+QVXNx2/38qDbmeYYf1wdte9EO37K9eMq3r+541qo0byhYU899BhPB7Cv9QqD7wIbR1B6OAc9kEfYCA4AAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="A1S5fojrAunSDrFbD8OfGmFHdRFZymSM/1ss3G+NEttCLfHkXvlcF6LGLH8Mo5PakLO1sCASXU1/gQf6XGuTBgwAAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXRhZ3NlcnZpY2VzLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9">
+
+    <!-- lite-youtube custom element -->
+    <link href="./犬クイズ_files/lite-yt-embed.css" rel="stylesheet">
+
+    <script src="./犬クイズ_files/lite-yt-embed.js.ダウンロード"></script>
+
+
+    <!--google serch-->
+
+    <!-- Google tag (gtag.js) -->
+    <script async="" src="./犬クイズ_files/js"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-JRZYBVKSP3');
+    </script>
+</head>
+<body class="  pace-done" aria-hidden="false" style="padding: 50px 0px 154px;"><div class="pace  pace-inactive"><div class="pace-progress" data-progress-text="100%" data-progress="99" style="transform: translate3d(100%, 0px, 0px);">
+  <div class="pace-progress-inner"></div>
+</div>
+<div class="pace-activity"></div></div>
+<ins class="adsbygoogle adsbygoogle-noablate" data-adsbygoogle-status="done" style="display: none !important;" data-ad-status="unfilled"><div id="aswift_0_host" style="border: none; height: 0px; width: 0px; margin: 0px; padding: 0px; position: relative; visibility: visible; background-color: transparent; display: inline-block;"><iframe id="aswift_0" name="aswift_0" style="left:0;position:absolute;top:0;border:0;width:undefinedpx;height:undefinedpx;min-height:auto;max-height:none;min-width:auto;max-width:none;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="attribution-reporting; run-ad-auction" src="./犬クイズ_files/ads.html" data-google-container-id="a!1" tabindex="0" title="Advertisement" aria-label="Advertisement" data-load-complete="true"></iframe></div></ins><!-- header -->
+<!-- Login dialog BEGIN -->
+<div id="login_alert" class="modal fade" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document" style="width: 450px;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">×</span></button>
+                <b class="modal-title">Please Login</b>
+            </div>
+            <div class="modal-body">
+                <form method="POST" action="https://www.japanitguide.com/login" accept-charset="UTF-8">
+                    <div class="form-group">
+                        <label class="control-label" for="username">username</label>
+                        <input class="form-control" id="ajax_login_username" name="username" type="text" autocomplete="“off”" required="">
+                    </div>
+                    <div class="form-group">
+                        <label class="control-label" for="password">password</label>
+                        <input class="form-control" id="ajax_login_password" name="password" type="password" autocomplete="“off”" required="">
+                    </div>
+                    <div class="form-group">
+                        <button id="ajax_login_submit" class="btn btn-success btn-block btn-sm" type="button">
+                            Login Use it
+                        </button>
+                    </div>
+                    <div class="form-group">
+                        <div id="ajax_login_message" class="text-danger"></div>
+                    </div>
+                        <fieldset class="form-group">
+                        </fieldset>
+                </form>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div><!-- /.modal -->
+<!-- Login dialog END -->
+
+<!--[if lt IE 9]>
+<div class="alert alert-danger alert-dismissible fade in" role="alert" style="margin-bottom:0">
+	<button type="button" class="close" data-dismiss="alert"><span aria-hidden="true">×</span><span class="sr-only">Close</span></button>
+	<strong>You are using lower version browser，</strong> There may be differences in the display of this page。
+    We recommend that you upgrade to
+	<a href="http://www.google.cn/intl/zh-CN/chrome/" target="_blank">Chrome</a>
+    Or the following browsers：
+	<a href="www.mozilla.org/en-US/firefox/‎" target="_blank">Firefox</a> /
+	<a href="http://www.apple.com.cn/safari/" target="_blank">Safari</a> /
+	<a href="http://www.opera.com/" target="_blank">Opera</a> /
+	<a href="http://windows.microsoft.com/en-us/internet-explorer/download-ie" target="_blank">Internet Explorer 9+</a>
+</div>
+<![endif]-->
+
+
+<!-- Fixed navbar -->
+<header class="site-header headroom" id="myHeader">
+    <div class="container">
+        <nav class="navbar navbar-expand-lg navbar-light bg-light" role="navigation">
+            <div class="navbar-header">
+                <button class="navbar-toggle" type="button" data-toggle="collapse" data-target=".navbar-collapse">
+                    <span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="https://www.japanitguide.com/" title="ITチュートリアル">
+                    <img src="./犬クイズ_files/logo-ly.webp" alt="ITチュートリアル " style="width: 100%; height: 32px;">
+                </a>
+            </div>
+            <div class="collapse navbar-collapse ">
+                <ul class="nav navbar-nav mr-auto ">
+
+                       <li class="nav-item dropdown" style="border-top-width: 0px;">
+                           <a href="https://www.japanitguide.com/about-Us.html" nav="私たちについて" title="私たちについて" class="nav-link dropdown-toggle" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" style="color:#f5f5f5">私たちについて <i class="fa fa-angle-down"></i>
+                           </a>
+
+                           <ul class="dropdown-menu" aria-labelledby="navbarDropdown" style="background-color: #171717;border-top-width: 0px;">
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/about-Us.html" style="color: #03a9f4;" title="私たちについて">  <i class="fa fa-book"></i> 私たちについて </a>
+                               </li>
+                           </ul>
+                       </li>
+
+                       <li class="nav-item dropdown" style="border-top-width: 0px;">
+                           <a href="https://www.japanitguide.com/html-technology.html" nav="HTML テクノロジー" title="HTML テクノロジー" class="nav-link dropdown-toggle" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" style="color:#f5f5f5">HTML テクノロジー <i class="fa fa-angle-down"></i>
+                           </a>
+
+                           <ul class="dropdown-menu" aria-labelledby="navbarDropdown" style="background-color: #171717;border-top-width: 0px;">
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/html.html" style="color: #03a9f4;" title="HTML">  <i class="fa fa-book"></i> HTML </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/html5.html" style="color: #03a9f4;" title="html5">  <i class="fa fa-book"></i> html5 </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/html-reference.html" style="color: #03a9f4;" title="htmlリファレンスマニュアル">  <i class="fa fa-book"></i> htmlリファレンスマニュアル </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/html-questions.html" style="color: #03a9f4;" title="html関連の質問">  <i class="fa fa-book"></i> html関連の質問 </a>
+                               </li>
+                           </ul>
+                       </li>
+
+                       <li class="nav-item dropdown" style="border-top-width: 0px;">
+                           <a href="https://www.japanitguide.com/CSS.html" nav="CSS" title="CSS" class="nav-link dropdown-toggle" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" style="color:#f5f5f5">CSS <i class="fa fa-angle-down"></i>
+                           </a>
+
+                           <ul class="dropdown-menu" aria-labelledby="navbarDropdown" style="background-color: #171717;border-top-width: 0px;">
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/CSS-Tutorial.html" style="color: #03a9f4;" title="CSS チュートリアル">  <i class="fa fa-book"></i> CSS チュートリアル </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/CSS3-Tutorial.html" style="color: #03a9f4;" title="CSS3 チュートリアル">  <i class="fa fa-book"></i> CSS3 チュートリアル </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/CSS-guide.html" style="color: #03a9f4;" title="CSS リファレンス手册">  <i class="fa fa-book"></i> CSS リファレンス手册 </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/CSS-questions.html" style="color: #03a9f4;" title="CSS関連の質問">  <i class="fa fa-book"></i> CSS関連の質問 </a>
+                               </li>
+                           </ul>
+                       </li>
+
+                       <li class="nav-item dropdown" style="border-top-width: 0px;">
+                           <a href="https://www.japanitguide.com/bootstrap.html" nav="Bootstrap" title="Bootstrap" class="nav-link dropdown-toggle" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" style="color:#f5f5f5">Bootstrap <i class="fa fa-angle-down"></i>
+                           </a>
+
+                           <ul class="dropdown-menu" aria-labelledby="navbarDropdown" style="background-color: #171717;border-top-width: 0px;">
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/bootstrap3.html" style="color: #03a9f4;" title="bootstrap3 チュートリアル">  <i class="fa fa-book"></i> bootstrap3 チュートリアル </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/bootstrap4.html" style="color: #03a9f4;" title="bootstrap4 チュートリアル">  <i class="fa fa-book"></i> bootstrap4 チュートリアル </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/bootstrap5.html" style="color: #03a9f4;" title="bootstrap5 チュートリアル">  <i class="fa fa-book"></i> bootstrap5 チュートリアル </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/Bootstrap-issues.html" style="color: #03a9f4;" title="Bootstrap 関連する質問">  <i class="fa fa-book"></i> Bootstrap 関連する質問 </a>
+                               </li>
+                           </ul>
+                       </li>
+
+                       <li class="nav-item dropdown" style="border-top-width: 0px;">
+                           <a href="https://www.japanitguide.com/JavaScript.html" nav="JavaScript" title="JavaScript" class="nav-link dropdown-toggle" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" style="color:#f5f5f5">JavaScript <i class="fa fa-angle-down"></i>
+                           </a>
+
+                           <ul class="dropdown-menu" aria-labelledby="navbarDropdown" style="background-color: #171717;border-top-width: 0px;">
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/JavaScript-Basics.html" style="color: #03a9f4;" title="JavaScript の基本">  <i class="fa fa-book"></i> JavaScript の基本 </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/HTML-DOM.html" style="color: #03a9f4;" title="HTML DOM チュートリアル">  <i class="fa fa-book"></i> HTML DOM チュートリアル </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/JavaScript-Reference.html" style="color: #03a9f4;" title="JavaScript リファレンスマニュアル">  <i class="fa fa-book"></i> JavaScript リファレンスマニュアル </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/JavaScript-questions.html" style="color: #03a9f4;" title="JavaScript 関連の質問">  <i class="fa fa-book"></i> JavaScript 関連の質問 </a>
+                               </li>
+                           </ul>
+                       </li>
+
+                       <li class="nav-item dropdown" style="border-top-width: 0px;">
+                           <a href="https://www.japanitguide.com/jQuery.html" nav="jQuery" title="jQuery" class="nav-link dropdown-toggle" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" style="color:#f5f5f5">jQuery <i class="fa fa-angle-down"></i>
+                           </a>
+
+                           <ul class="dropdown-menu" aria-labelledby="navbarDropdown" style="background-color: #171717;border-top-width: 0px;">
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/jQuery-Tutorial.html" style="color: #03a9f4;" title="jQuery チュートリアル">  <i class="fa fa-book"></i> jQuery チュートリアル </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/jQuery-Reference.html" style="color: #03a9f4;" title="jQueryリファレンスマニュアル">  <i class="fa fa-book"></i> jQueryリファレンスマニュアル </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/jQuery-UI.html" style="color: #03a9f4;" title="jQuery UI チュートリアル">  <i class="fa fa-book"></i> jQuery UI チュートリアル </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/jQuery-EasyUI.html" style="color: #03a9f4;" title="jQuery EasyUI チュートリアル">  <i class="fa fa-book"></i> jQuery EasyUI チュートリアル </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/AJAX-Tutorial.html" style="color: #03a9f4;" title="AJAX チュートリアル">  <i class="fa fa-book"></i> AJAX チュートリアル </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/jQuery-questions.html" style="color: #03a9f4;" title="jQuery関連の質問">  <i class="fa fa-book"></i> jQuery関連の質問 </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/jQuery-UI-Reference.html" style="color: #03a9f4;" title="jQuery UI 関連の質問">  <i class="fa fa-book"></i> jQuery UI 関連の質問 </a>
+                               </li>
+                           </ul>
+                       </li>
+
+                       <li class="nav-item dropdown" style="border-top-width: 0px;">
+                           <a href="https://www.japanitguide.com/Front-end-framework.html" nav="Front-end Framework" title="Front-end Framework" class="nav-link dropdown-toggle" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" style="color:#f5f5f5">Front-end Framework <i class="fa fa-angle-down"></i>
+                           </a>
+
+                           <ul class="dropdown-menu" aria-labelledby="navbarDropdown" style="background-color: #171717;border-top-width: 0px;">
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/AngularJS.html" style="color: #03a9f4;" title="AngularJS チュートリアル">  <i class="fa fa-book"></i> AngularJS チュートリアル </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/AngularJS-Reference.html" style="color: #03a9f4;" title="AngularJS リファレンスマニュアル">  <i class="fa fa-book"></i> AngularJS リファレンスマニュアル </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/vuejs.html" style="color: #03a9f4;" title="Vue.js チュートリアル">  <i class="fa fa-book"></i> Vue.js チュートリアル </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/Vue3.html" style="color: #03a9f4;" title="Vue3 チュートリアル">  <i class="fa fa-book"></i> Vue3 チュートリアル </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/React.html" style="color: #03a9f4;" title="React チュートリアル">  <i class="fa fa-book"></i> React チュートリアル </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/AngularJS-questions.html" style="color: #03a9f4;" title="AngularJS 関連の質問">  <i class="fa fa-book"></i> AngularJS 関連の質問 </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/Vue-questions.html" style="color: #03a9f4;" title="Vue 関連の質問">  <i class="fa fa-book"></i> Vue 関連の質問 </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/React-questions.html" style="color: #03a9f4;" title="React 関連の質問">  <i class="fa fa-book"></i> React 関連の質問 </a>
+                               </li>
+                           </ul>
+                       </li>
+
+                       <li class="nav-item dropdown" style="border-top-width: 0px;">
+                           <a href="https://www.japanitguide.com/Blockchain.html" nav="ブロックチェーン技術" title="ブロックチェーン技術" class="nav-link dropdown-toggle" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" style="color:#f5f5f5">ブロックチェーン技術 <i class="fa fa-angle-down"></i>
+                           </a>
+
+                           <ul class="dropdown-menu" aria-labelledby="navbarDropdown" style="background-color: #171717;border-top-width: 0px;">
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/dapps.html" style="color: #03a9f4;" title="DApps">  <i class="fa fa-book"></i> DApps </a>
+                               </li>
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/blockchain.html" style="color: #03a9f4;" title="Blockchain">  <i class="fa fa-book"></i> Blockchain </a>
+                               </li>
+                           </ul>
+                       </li>
+
+                       <li class="nav-item dropdown" style="border-top-width: 0px;">
+                           <a href="https://www.japanitguide.com/compute.html" nav="compute" title="compute" class="nav-link dropdown-toggle" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" style="color:#f5f5f5">compute <i class="fa fa-angle-down"></i>
+                           </a>
+
+                           <ul class="dropdown-menu" aria-labelledby="navbarDropdown" style="background-color: #171717;border-top-width: 0px;">
+                               <li class="dropdown-item">
+                                   <a href="https://www.japanitguide.com/compute-engine.html" style="color: #03a9f4;" title="compute engine">  <i class="fa fa-book"></i> compute engine </a>
+                               </li>
+                           </ul>
+                       </li>
+                </ul>
+                <ul class="navbar-button list-inline" id="header_user">
+                    <li view="search">
+                        <form method="GET" action="https://www.japanitguide.com/search" accept-charset="UTF-8" class="navbar-form navbar-left">
+                            <div class="form-group">
+                                <input class="form-control search-input mac-style" placeholder="search" name="kw" type="text" value="">
+                                <button class="search-btn" type="submit" aria-label="search"><i class="fa fa-search"></i></button>
+                            </div>
+                        </form>
+                    </li>
+                        <!--<li><a href="/login" class="btn btn-default btn-sm signup">log in</a></li>
+                            <li><a href="/register" class="btn btn-primary btn-sm signup">registered</a></li>
+                        -->
+                </ul>
+            </div>
+        </nav>
+
+
+    </div>
+</header>
+
+
+
+<script type="text/javascript">
+$(function () {
+	$('a[nav]').each(function(){  
+        $this = $(this);
+        if($this[0].href == String(window.location)){  
+            $this.closest('li').addClass("active");  
+        }  
+    });
+});
+document.addEventListener('DOMContentLoaded', function() {
+    // 获取header的高度
+    const headerHeight = document.getElementById('myHeader').offsetHeight -40;
+    // 设置main内容的上边距，使其下移
+    document.getElementById('mainContent').style.marginTop = headerHeight+'px';
+    // 移除初始的padding-top，避免双重间距
+    document.getElementById('mainContent').style.paddingTop = '0';
+});
+
+</script>
+
+<!-- Header END -->
+<!-- /header -->
+
+<!-- content -->
+<div class="wrap" id="mainContent" style="margin-top: 61px; padding-top: 0px;">
+    <!-- Main -->
+    <div class="container">
+    
+    
+    
+        
+        <title>online compiler</title>
+        <script src="./犬クイズ_files/codemirror.min.js.ダウンロード"></script>
+        <link rel="stylesheet" href="./犬クイズ_files/codemirror.min.css">
+        <script src="./犬クイズ_files/htmlmixed.min.js.ダウンロード"></script>
+        <script src="./犬クイズ_files/css.min.js.ダウンロード"></script>
+        <script src="./犬クイズ_files/javascript.min.js.ダウンロード"></script>
+        <script src="./犬クイズ_files/xml.min.js.ダウンロード"></script>
+        <script src="./犬クイズ_files/closetag.min.js.ダウンロード"></script>
+        <script src="./犬クイズ_files/closebrackets.min.js.ダウンロード"></script>
+        <!--[if lt IE 9]>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/r29/html5.min.js"></script>
+        <![endif]-->
+    
+    
+    <input type="text" id="flag_turn" name="flag_catalog" style="display:none">
+    <div class="container">
+        <div class="row">
+
+            <div class="col-sm-6 col-xs-12" id="turn_flag1">
+                <div class="panel panel-default">
+                    <div class="panel-heading">
+                        <form class="form-inline">
+                            <div class="row">
+                                <div class="col-xs-12 text-right">
+                                    <button type="button" class="btn btn-success" onclick="turndisplay()" id="submitBTN1"><span class="glyphicon glyphicon-send"></span>Toggle layout</button>
+                                    <button type="button" class="btn btn-success" onclick="submitTryit()" id="submitBTN"><span class="glyphicon glyphicon-send"></span> Click Run</button>
+
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="panel-body">
+			<textarea class="form-control" id="textareaCode" name="textareaCode" style="display: none;">   
+   
+   
+       
+       初めてのHTMLページ
+   
+   
+       こんにちは、世界！
+       これは、メモ帳で作成したHTMLページです。
+   
+
+   
+   </textarea><div class="CodeMirror cm-s-default" style="width: 100%; height: 501.84px;"><div style="overflow: hidden; position: relative; width: 3px; height: 0px; top: 363.2px; left: 53px;"><textarea autocorrect="off" autocapitalize="off" spellcheck="false" tabindex="0" style="position: absolute; bottom: -1em; padding: 0px; width: 1000px; height: 1em; outline: none;"></textarea></div><div class="CodeMirror-vscrollbar" tabindex="-1" cm-not-content="true" style="display: block; bottom: 4px;"><div style="min-width: 1px; height: 2779px;"></div></div><div class="CodeMirror-hscrollbar" tabindex="-1" cm-not-content="true" style="right: 4px; left: 0px; display: block;"><div style="height: 100%; min-height: 1px; width: 926px;"></div></div><div class="CodeMirror-scrollbar-filler" cm-not-content="true" style="height: 4px; width: 4px; display: block;"></div><div class="CodeMirror-gutter-filler" cm-not-content="true"></div><div class="CodeMirror-scroll" tabindex="-1"><div class="CodeMirror-sizer" style="margin-left: 0px; margin-bottom: -4px; border-right-width: 26px; min-height: 2768px; min-width: 875px; padding-right: 4px; padding-bottom: 4px;"><div style="position: relative; top: 2000px;"><div class="CodeMirror-lines" role="presentation"><div role="presentation" style="position: relative; outline: none;"><div class="CodeMirror-measure"><pre>x</pre></div><div class="CodeMirror-measure"><pre class="CodeMirror-line" role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-meta">&lt;!DOCTYPE html&gt;</span></span></pre></div><div style="position: relative; z-index: 1;"><div class="CodeMirror-selected" style="position: absolute; left: 4px; top: 620px; width: 867px; height: 20px;"></div><div class="CodeMirror-selected" style="position: absolute; left: 4px; top: 640px; width: 49px; height: 20px;"></div></div><div class="CodeMirror-cursors" style=""></div><div class="CodeMirror-code" role="presentation" style=""><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">div</span> <span class="cm-attribute">class</span>=<span class="cm-string">"shelf-number"</span><span class="cm-tag cm-bracket">&gt;</span>【 プレミアム棚 A-3 】<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">div</span><span class="cm-tag cm-bracket">&gt;</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">p</span><span class="cm-tag cm-bracket">&gt;</span>にあります！<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">p</span><span class="cm-tag cm-bracket">&gt;</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">div</span><span class="cm-tag cm-bracket">&gt;</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">p</span><span class="cm-tag cm-bracket">&gt;</span>この画面をレジで見せると<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">p</span><span class="cm-tag cm-bracket">&gt;</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">div</span> <span class="cm-attribute">class</span>=<span class="cm-string">"coupon"</span><span class="cm-tag cm-bracket">&gt;</span>✨ 本日限定：試供品サンプル1個プレゼント ✨<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">div</span><span class="cm-tag cm-bracket">&gt;</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">button</span> <span class="cm-attribute">class</span>=<span class="cm-string">"btn-option"</span> <span class="cm-attribute">style</span>=<span class="cm-string">"text-align:center; margin-top:20px;"</span> <span class="cm-attribute">onclick</span>=<span class="cm-string">"location.reload()"</span><span class="cm-tag cm-bracket">&gt;</span>もう一度診断する<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">button</span><span class="cm-tag cm-bracket">&gt;</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">div</span><span class="cm-tag cm-bracket">&gt;</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">div</span><span class="cm-tag cm-bracket">&gt;</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">script</span><span class="cm-tag cm-bracket">&gt;</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-keyword">function</span> <span class="cm-def">nextQuestion</span>(<span class="cm-def">currentId</span>, <span class="cm-def">nextId</span>) {</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">document</span>.<span class="cm-property">getElementById</span>(<span class="cm-variable-2">currentId</span>).<span class="cm-property">classList</span>.<span class="cm-property">remove</span>(<span class="cm-string">'active'</span>);</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">document</span>.<span class="cm-property">getElementById</span>(<span class="cm-variable-2">nextId</span>).<span class="cm-property">classList</span>.<span class="cm-property">add</span>(<span class="cm-string">'active'</span>);</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">}</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-keyword">function</span> <span class="cm-def">showResult</span>(<span class="cm-def">type</span>) {</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">document</span>.<span class="cm-property">getElementById</span>(<span class="cm-string">'q3'</span>).<span class="cm-property">classList</span>.<span class="cm-property">remove</span>(<span class="cm-string">'active'</span>);</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-keyword">const</span> <span class="cm-def">resultDiv</span> <span class="cm-operator">=</span> <span class="cm-variable">document</span>.<span class="cm-property">getElementById</span>(<span class="cm-string">'result'</span>);</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-keyword">const</span> <span class="cm-def">textPara</span> <span class="cm-operator">=</span> <span class="cm-variable">document</span>.<span class="cm-property">getElementById</span>(<span class="cm-string">'result-text'</span>);</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable-2">resultDiv</span>.<span class="cm-property">style</span>.<span class="cm-property">display</span> <span class="cm-operator">=</span> <span class="cm-string">'block'</span>;</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-keyword">if</span>(<span class="cm-variable-2">type</span> <span class="cm-operator">===</span> <span class="cm-string">'A'</span>) {</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable-2">textPara</span>.<span class="cm-property">innerText</span> <span class="cm-operator">=</span> <span class="cm-string">"「関節・骨密度ケア」が必要なタイミングかもしれません。高タンパクでミネラルバランスの整ったフードがおすすめです！"</span>;</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">} <span class="cm-keyword">else</span> <span class="cm-keyword">if</span>(<span class="cm-variable-2">type</span> <span class="cm-operator">===</span> <span class="cm-string">'B'</span>) {</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable-2">textPara</span>.<span class="cm-property">innerText</span> <span class="cm-operator">=</span> <span class="cm-string">"「皮膚・被毛の潤い」がポイント。オメガ3脂肪酸を豊富に含んだプレミアムフードを試してみませんか？"</span>;</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">} <span class="cm-keyword">else</span> {</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable-2">textPara</span>.<span class="cm-property">innerText</span> <span class="cm-operator">=</span> <span class="cm-string">"「腸内環境の安定」が健康の鍵。良質な食物繊維とプロバイオティクス配合のフードが最適です！"</span>;</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">}</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">}</span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">script</span><span class="cm-tag cm-bracket">&gt;</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">body</span><span class="cm-tag cm-bracket">&gt;</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">html</span><span class="cm-tag cm-bracket">&gt;</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">   </span></pre><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">   </span></pre></div></div></div></div></div><div style="position: absolute; height: 26px; width: 1px; border-bottom: 4px solid transparent; top: 2768px;"></div><div class="CodeMirror-gutters" style="display: none; height: 2798px;"></div></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-xs-12" id="turn_flag2">
+                <div class="panel panel-default">
+                    <div class="panel-heading"><form class="form-inline"> <button type="button" class="btn btn-default">Running Result</button></form></div>
+                    <div class="panel-body"><div id="iframewrapper"><iframe frameborder="0" id="iframeResult" style="height: 501.84px; width: 98%;" src="./犬クイズ_files/saved_resource(2).html"></iframe></div></div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    <script>
+        var mixedMode = {
+            name: "htmlmixed",
+            scriptTypes: [{matches: /\/x-handlebars-template|\/x-mustache/i,
+                mode: null},
+                {matches: /(text|application)\/(x-)?vb(a|script)/i,
+                    mode: "vbscript"}]
+        };
+        var editor = CodeMirror.fromTextArea(document.getElementById("textareaCode"), {
+            mode: mixedMode,
+            selectionPointer: true,
+            lineNumbers: false,
+            matchBrackets: true,
+            indentUnit: 4,
+            indentWithTabs: true
+        });
+
+        window.addEventListener("resize", autodivheight);
+
+        var x = 0;
+        function autodivheight(){
+            var winHeight=0;
+            if (window.innerHeight) {
+                winHeight = window.innerHeight;
+            } else if ((document.body) && (document.body.clientHeight)) {
+                winHeight = document.body.clientHeight;
+            }
+            //通过深入Document内部对body进行检测，获取浏览器窗口高度
+            if (document.documentElement && document.documentElement.clientHeight) {
+                winHeight = document.documentElement.clientHeight;
+            }
+            height = winHeight*0.68
+            editor.setSize('100%', height);
+            document.getElementById("iframeResult").style.height= height +"px";
+            document.getElementById("iframeResult").style.width= "98%";
+        }
+        function submitTryit() {
+            var text = editor.getValue();
+            var patternHtml = /<html[^>]*>((.|[\n\r])*)<\/html>/im
+            var patternHead = /<head[^>]*>((.|[\n\r])*)<\/head>/im
+            var array_matches_head = patternHead.exec(text);
+            var patternBody = /<body[^>]*>((.|[\n\r])*)<\/body>/im;
+
+            var array_matches_body = patternBody.exec(text);
+            var basepath_flag = 1;
+            var basepath = '';
+            if(basepath_flag) {
+                basepath = '<base href="" target="_blank">';
+            }
+            if(array_matches_head) {
+                text = text.replace('<head>', '<head>' + basepath );
+            } else if (patternHtml) {
+                text = text.replace('<html>', '<head>' + basepath + '</head>');
+            } else if (array_matches_body) {
+                text = text.replace('<body>', '<body>' + basepath );
+            } else {
+                text = basepath + text;
+            }
+            var ifr = document.createElement("iframe");
+            ifr.setAttribute("frameborder", "0");
+            ifr.setAttribute("id", "iframeResult");
+            document.getElementById("iframewrapper").innerHTML = "";
+            document.getElementById("iframewrapper").appendChild(ifr);
+
+            var ifrw = (ifr.contentWindow) ? ifr.contentWindow : (ifr.contentDocument.document) ? ifr.contentDocument.document : ifr.contentDocument;
+            ifrw.document.open();
+            ifrw.document.write(text);
+            ifrw.document.close();
+            autodivheight();
+        }
+        function turndisplay(){
+
+            var flag_catalog= $('#flag_turn').val();
+            if(flag_catalog=="1"){
+                $('#turn_flag1').attr("class","col-sm-6 col-xs-12");
+                $('#turn_flag2').attr("class","col-sm-6 col-xs-12");
+                $('#flag_turn').val("0");
+            }else{
+                $('#turn_flag1').attr("class","col-sm-12 col-xs-12");
+                $('#turn_flag2').attr("class","col-sm-12 col-xs-12");
+                $('#flag_turn').val("1");
+            }
+
+        }
+        submitTryit();
+        autodivheight();
+    </script>
+<script defer="" src="./犬クイズ_files/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;d1330117186b4129b1c24be56545eb5a&quot;,&quot;r&quot;:1,&quot;server_timing&quot;:{&quot;name&quot;:{&quot;cfCacheStatus&quot;:true,&quot;cfEdge&quot;:true,&quot;cfExtPri&quot;:true,&quot;cfL4&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfSpeedBrain&quot;:true},&quot;location_startswith&quot;:null}}" crossorigin="anonymous"></script>
+
+    
+
+    </div>
+</div>
+<!-- /content -->
+
+<!-- footer -->
+<footer class="footer" style="height: auto !important;">
+    <div class="container" style="height: auto !important;">
+        <div class="footer-row" style="height: auto !important;">
+            <nav class="footer-nav">
+                <a class="footer-nav-item footer-nav-logo" href="https://www.japanitguide.com/">
+                    <img src="./犬クイズ_files/logo-ly.webp" alt="ITチュートリアル" style="width: 100%; height: 22px;">
+                </a>
+                <span class="footer-nav-item">Copyright © ITチュートリアル</span>
+                <span class="footer-nav-item"></span>
+            </nav>
+            <div class="gh-foot-min-back hidden-xs hidden-sm">
+                <!-- 请保留此处标识-->
+                <span class="footer-nav-item">Powered by <a href="https://www.japanitguide.com/compiler#" target="_blank">Copyright © ITチュートリアル</a></span>
+            </div>
+        <div class="google-auto-placed" style="width: 100%; height: auto !important; clear: both; text-align: center;"><ins data-ad-format="auto" class="adsbygoogle adsbygoogle-noablate" data-ad-client="ca-pub-1397353884528455" data-adsbygoogle-status="done" style="display: block; margin: 10px auto; background-color: transparent; height: 280px;" data-ad-status="filled"><div id="aswift_1_host" style="border: none; height: 280px; width: 956px; margin: 0px; padding: 0px; position: relative; visibility: visible; background-color: transparent; display: inline-block; overflow: visible;"><iframe id="aswift_1" name="aswift_1" style="left:0;position:absolute;top:0;border:0;width:956px;height:280px;min-height:auto;max-height:none;min-width:auto;max-width:none;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="956" height="280" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="attribution-reporting; run-ad-auction" src="./犬クイズ_files/ads(1).html" data-google-container-id="a!2" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CPmdlOzKrZIDFUBMwwYd2LAAJA" data-load-complete="true"></iframe></div></ins></div></div>
+    </div>
+</footer>
+
+<a href="https://www.japanitguide.com/compiler#" class="site-scroll-top" style="display: none;"></a>
+
+<script type="text/javascript">
+    seajs.use('main', function (main) {
+        main.init();
+    });
+</script>
+
+
+
+<script type="text/javascript">
+    $(function(){
+        $(".design").click(function () {
+            var id = $(this).attr("data-id");
+            var divset =$(".pro-list");
+            for (var i = 0; i<divset.length;i++) {
+                divset[i].style.display="none";
+            };
+
+            $(".tagid" + id).show();
+
+        });
+        $("#allProject").click(function () {
+            $(".pro-list").show();
+        });
+    });
+</script>
+
+
+<ins class="adsbygoogle adsbygoogle-noablate" data-adsbygoogle-status="done" data-anchor-status="dismissed" data-ad-status="filled" style="display: block; width: auto !important; height: 129px !important; bottom: -124px; clear: none !important; float: none !important; left: 50%; margin: 0px !important; max-height: none !important; max-width: none !important; opacity: 1; overflow: visible !important; padding: 0px !important; position: fixed; right: auto !important; top: auto !important; vertical-align: baseline !important; visibility: visible !important; z-index: 2147483647; transform: translateX(-50%); box-shadow: rgba(0, 0, 0, 0.5) 0px -4px 12px -4px, rgba(0, 0, 0, 0.3) 0px 4px 8px -3px; border-radius: 5px; background: rgb(250, 250, 250) !important;" data-anchor-shown="true"><div class="grippy-host"><template shadowrootmode="closed"><ins class="ee" style="inset: auto !important; clear: none !important; display: block !important; float: none !important; height: 5px !important; margin: 0px !important; max-height: none !important; max-width: none !important; opacity: 1 !important; overflow: visible !important; padding: 0px !important; position: relative !important; vertical-align: baseline !important; visibility: visible !important; width: auto !important; z-index: 1 !important; background-color: rgb(250, 250, 250) !important; box-shadow: rgba(0, 0, 0, 0.5) 0px -4px 12px -4px, rgba(0, 0, 0, 0.3) 0px 4px 8px -3px !important; border-top-left-radius: 5px !important; border-top-right-radius: 5px !important;"><span style="display: block !important; width: 80px !important; height: 45px !important; bottom: 0px !important; left: 50% !important; pointer-events: none !important; position: absolute !important; transform: translateX(-50%) !important;"><svg style="margin: 0px !important; position: absolute !important; bottom: 0px !important; left: 0% !important; display: block !important; width: 80px !important; height: 30px !important; transform: none !important; pointer-events: initial !important;"><defs><filter id="dropShadowTop" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><fecomponenttransfer in="SourceAlpha" result="TransferredAlpha"><fefuncr type="discrete" tableValues="0.5"></fefuncr><fefuncg type="discrete" tableValues="0.5"></fefuncg><fefuncb type="discrete" tableValues="0.5"></fefuncb></fecomponenttransfer><fegaussianblur in="TransferredAlpha" stdDeviation="2"></fegaussianblur><feoffset dx="0" dy="0" result="offsetblur"></feoffset><femerge><femergenode></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs><path d="M10,26 L10,6 A6,6 0 0,1 16,1 L60,1 A6,6 0 0,1 66,6 L66,20 66,26 Z" stroke="#FAFAFA" stroke-width="1" fill="#FAFAFA" style="filter: url(&quot;#dropShadowTop&quot;);"></path><rect x="0" y="25" width="80" height="5" style="fill: rgb(250, 250, 250);"></rect><g class="down" stroke="#616161" stroke-width="2px" stroke-linecap="square"><line x1="32" y1="18" x2="38" y2="12"></line><line x1="38" y1="12" x2="44" y2="18"></line></g></svg></span></ins></template></div><div id="aswift_3_host" style="border: none !important; height: 124px !important; width: 1005px !important; margin: 0px !important; padding: 0px !important; position: relative !important; visibility: visible !important; background-color: transparent !important; display: inline-block !important; inset: auto !important; clear: none !important; float: none !important; max-height: none !important; max-width: none !important; opacity: 1 !important; overflow: visible !important; vertical-align: baseline !important; z-index: auto !important;"><iframe id="aswift_3" name="aswift_3" style="min-height: auto; max-height: none; min-width: auto; max-width: none; width: 1005px !important; height: 124px !important; display: block; margin: 0px auto;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="1005" height="124" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="attribution-reporting; run-ad-auction" src="./犬クイズ_files/zrt_lookup_fy2021.html" data-google-container-id="a!4" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CKfz8evKrZIDFblKwwYdWc0a5Q" data-load-complete="true"></iframe></div></ins><iframe src="./犬クイズ_files/aframe.html" width="0" height="0" style="display: none;"></iframe></body><iframe id="google_esf" name="google_esf" src="./犬クイズ_files/zrt_lookup_fy2021(1).html" style="display: none;"></iframe><ins class="adsbygoogle adsbygoogle-noablate" data-adsbygoogle-status="done" style="display: none !important; width: 100vw !important; height: 100vh !important; inset: 0px auto auto 0px !important; clear: none !important; float: none !important; margin: 0px !important; max-height: none !important; max-width: none !important; opacity: 1 !important; overflow: visible !important; padding: 0px !important; position: fixed !important; vertical-align: baseline !important; visibility: visible !important; z-index: 2147483647 !important; background: transparent !important;" aria-hidden="true" data-ad-status="filled" data-vignette-loaded="true"><div id="aswift_2_host" style="border: none !important; height: 100vh !important; width: 100vw !important; margin: 0px !important; padding: 0px !important; position: relative !important; visibility: visible !important; background-color: transparent !important; display: inline-block !important; inset: auto !important; clear: none !important; float: none !important; max-height: none !important; max-width: none !important; opacity: 1 !important; overflow: visible !important; vertical-align: baseline !important; z-index: auto !important;"><iframe id="aswift_2" name="aswift_2" style="min-height: auto !important; max-height: none !important; min-width: auto !important; max-width: none !important; width: 100vw !important; height: 100vh !important; inset: 0px auto auto 0px !important; position: absolute !important; clear: none !important; display: inline !important; float: none !important; margin: 0px !important; opacity: 1 !important; overflow: visible !important; padding: 0px !important; vertical-align: baseline !important; visibility: visible !important; z-index: auto !important;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="" height="" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="attribution-reporting; run-ad-auction" src="./犬クイズ_files/zrt_lookup_fy2021(2).html" data-google-container-id="a!3" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CKXz8evKrZIDFblKwwYdWc0a5Q" data-load-complete="true"></iframe></div></ins></html>
